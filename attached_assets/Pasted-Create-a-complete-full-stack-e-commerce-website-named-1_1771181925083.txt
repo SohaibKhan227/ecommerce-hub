@@ -1,0 +1,126 @@
+Create a complete full-stack e-commerce website named 110chemicals.com for selling cosmetic-grade chemicals and related raw materials. This business is based in Pakistan, so the website must be designed according to Pakistan’s cosmetic and chemical standards, including proper product descriptions, safety information, and usage guidelines.
+
+Core Requirements
+1. Frontend (Customer Website)
+
+Modern, professional, clean UI suitable for a chemical & cosmetics raw-material brand
+
+Fully responsive (mobile, tablet, desktop)
+
+Pages required:
+
+Home page (brand intro, featured products, categories)
+
+Products page (list all cosmetic-grade chemicals)
+
+Product detail pages:
+
+Product name
+
+INCI name
+
+Description
+
+Usage in cosmetics
+
+Safety / handling notes
+
+Price
+
+Available stock
+
+Cart page
+
+Checkout page
+
+Login / Signup page
+
+Contact page
+
+Product categories (e.g. surfactants, preservatives, fragrances, emulsifiers, actives, etc.)
+
+Search and filter functionality
+
+Add to cart, update quantity, remove items
+
+2. Payment Gateways (Pakistan)
+
+Integrate Pakistan-based payment gateways, including:
+
+JazzCash
+
+EasyPaisa
+
+Bank Transfer (IBFT)
+
+Cash on Delivery (optional)
+
+During checkout:
+
+Collect customer details (name, phone number, email, address)
+
+Allow customer to select payment method
+
+Save payment status (pending, paid, failed)
+
+Generate order confirmation after successful checkout
+
+3. Backend (Admin Dashboard)
+
+Create a secure admin dashboard with login authentication.
+
+Admin features:
+
+Add / edit / delete products
+
+Manage product categories
+
+Upload product images
+
+Inventory management:
+
+Increase / decrease stock
+
+Automatic stock reduction after order
+
+Order management:
+
+View all orders
+
+View order details (products, quantity, payment method, customer info)
+
+Update order status (pending, processing, shipped, delivered)
+
+Basic analytics:
+
+Total orders
+
+Total revenue
+
+Low-stock alerts
+
+4. Technical Stack
+
+Backend with Node.js + Express OR PHP
+
+Database: MySQL / PostgreSQL
+
+Secure authentication (hashed passwords)
+
+Clean and well-structured code
+
+Environment variables for payment keys
+
+Ready for deployment
+
+5. Additional Notes
+
+The project must be fully functional, not just UI
+
+All data (products, orders, users) must be stored in the database
+
+Follow best practices for security and scalability
+
+The website should be ready to run inside Replit without errors
+
+Build the complete frontend + backend in one project.
