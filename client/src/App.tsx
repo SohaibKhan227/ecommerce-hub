@@ -13,6 +13,8 @@ import Cart from "@/pages/Cart";
 import Checkout from "@/pages/Checkout";
 import Auth from "@/pages/Auth";
 import AdminDashboard from "@/pages/AdminDashboard";
+import About from "@/pages/About";
+import Contact from "@/pages/Contact";
 
 function Router() {
   return (
@@ -24,6 +26,8 @@ function Router() {
       <Route path="/checkout" component={Checkout} />
       <Route path="/auth" component={Auth} />
       <Route path="/admin/dashboard" component={AdminDashboard} />
+      <Route path="/about" component={About} />
+      <Route path="/contact" component={Contact} />
       
       {/* Fallback to 404 */}
       <Route component={NotFound} />
